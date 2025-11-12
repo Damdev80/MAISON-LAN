@@ -1,24 +1,17 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { useState } from 'react';
-import AddToCartModal from './AddToCartModal';
 import CartConfirmModal from './CartConfirmModal';
 
 const ProductCard = ({ product }) => {
   const { addToCart } = useCart();
-  const [showOptionsModal, setShowOptionsModal] = useState(false);
   const [showConfirmModal, setShowConfirmModal] = useState(false);
 
-  const handleAddToCart = (size, color) => {
-    addToCart(product, 1, size, color);
-    setShowOptionsModal(false);
-    setShowConfirmModal(true);
-  };
-
-  const handleButtonClick = (e) => {
+  const handleAddToCart = (e) => {
     e.preventDefault();
     e.stopPropagation();
-    setShowOptionsModal(true);
+    addToCart(product, 1, 'M', 'Negro');
+    setShowConfirmModal(true);
   };
 
   return (
@@ -56,19 +49,13 @@ const ProductCard = ({ product }) => {
 
       {/* Add to Cart Button */}
       <button
-        onClick={handleButtonClick}
+        onClick={handleAddToCart}
         className="w-full bg-black text-white py-2.5 text-xs uppercase tracking-widest hover:bg-[#751718] transition-colors"
       >
         Agregar
       </button>
 
-      {/* Modals */}
-      <AddToCartModal
-        isOpen={showOptionsModal}
-        onClose={() => setShowOptionsModal(false)}
-        onAddToCart={handleAddToCart}
-        productName={product.title}
-      />
+      {/* Modal */}
       <CartConfirmModal
         isOpen={showConfirmModal}
         onClose={() => setShowConfirmModal(false)}
