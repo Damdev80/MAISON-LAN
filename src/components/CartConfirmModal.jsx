@@ -6,7 +6,7 @@ const CartConfirmModal = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 bg-trasparent bg-opacity-50 z-50 flex items-center justify-center p-4">
+    <div className="fixed inset-0 bg-white/10 backdrop-blur-lg bg-opacity-50 z-50 flex items-center justify-center p-4">
       <div className="bg-white max-w-md w-full p-6">
         <div className="text-center mb-6">
           <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
