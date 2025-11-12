@@ -13,7 +13,7 @@ const localProducts = [
     id: 2,
     title: 'Conjunto Estampado',
     price: 180000,
-    description: 'Vestido corto en elegante tono palo de rosa. Mangas globo y escote cuadrado. Falda con volantes delicados.',
+    description: 'Conjunto Estampado elegante tono palo de rosa. Mangas globo y escote cuadrado. Falda con volantes delicados.',
     category: "women's clothing",
     image: '/IMG-20251111-WA0013.jpg',
     rating: { rate: 4.9, count: 167 }
