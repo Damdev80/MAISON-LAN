@@ -36,7 +36,7 @@ const HomePage = () => {
   }, [carouselImages.length]);
 
   return (
-    <div className="min-h-[90vh]">
+    <div className="min-h-[90vh] ">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         {/* Carrusel de fondo */}
